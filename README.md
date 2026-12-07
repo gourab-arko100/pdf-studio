@@ -166,12 +166,6 @@ PDF Studio supports static deployment on Vercel.
 | Build command | `npm run build` |
 | Output directory | `out` |
 
-Optional build-time configuration:
-
-```env
-PDF_STUDIO_GITHUB_URL=https://github.com/YOUR_USERNAME/pdf-studio
-```
-
 This enables the GitHub link in the application. No other configuration is mandatory.
 
 ## Known Limitations
@@ -186,17 +180,6 @@ This enables the GitHub link in the application. No other configuration is manda
 - Large documents and batch jobs depend on available browser memory.
 - Local recovery does not preserve undo history or support portable session files.
 
-## Engineering Documentation
-
-The development process and verification results are documented in the following reports:
-
-- [Final release audit](FINAL-RELEASE-REPORT.md)
-- [Phase 1 — PDF viewer](PHASE-1-REPORT.md)
-- [Phase 2 — Core editing](PHASE-2-REPORT.md)
-- [Phase 3 — Advanced annotations](PHASE-3-REPORT.md)
-- [Phase 4 — Management and conversion](PHASE-4-REPORT.md)
-- [Phase 5 — OCR and intelligent editing](PHASE-5-REPORT.md)
-- [Phase 6 — Polish and optimization](PHASE-6-REPORT.md)
 
 ## Acknowledgments
 

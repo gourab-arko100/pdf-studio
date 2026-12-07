@@ -98,35 +98,6 @@ The hosting provider still receives ordinary website and static asset requests. 
 - npm
 - A modern browser
 
-### Installation
-
-```bash
-npm ci
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
-
-No mandatory environment variables or API credentials are required.
-
-## Development Commands
-
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server |
-| `npm run lint` | Run ESLint |
-| `npm run typecheck` | Check TypeScript types |
-| `npm test` | Run unit tests |
-| `npm run build` | Generate the static production build |
-| `npm run test:e2e` | Run browser end-to-end tests against the built export |
-
-Install the test browser before running end-to-end tests:
-
-```bash
-npx playwright install chromium
-npm run build
-npm run test:e2e
-```
 
 ## Project Structure
 

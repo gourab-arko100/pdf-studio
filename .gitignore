@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+public/pdf-engine/
+public/ocr-engine/
+lib/pdf/runtime/display.mjs
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+test-results-*/
+.vercel/
+playwright-report/
+.env*
+.DS_Store
